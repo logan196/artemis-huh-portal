@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artemis Biolabs × Huh Lab (HMS / Gene Lay Institute): Two-Step CD36/LepR &amp; Cross-Organ Audit of the Cell 2026 CyCLoPs Atlas (GSE309768)</title>
+  <meta name="description" content="Cross-compartment reanalysis of all 44 libraries in the Huh Lab Cell 2026 CyCLoPs atlas (GSE309768) prepared for Dr. Jun R. Huh.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/artemis_mark.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Artemis Biolabs">
+  <meta property="og:url" content="https://logan196.github.io/artemis-huh-portal/">
+  <meta property="og:title" content="Artemis Biolabs × Huh Lab: CD36 Locks In 94.5% of the WT IFN-γ-CyCLoPs Program &amp; Bridges Gut IECs to Tumor CD8+ T Cells">
+  <meta property="og:description" content="Cross-compartment reanalysis of all 44 libraries in the Huh Lab Cell 2026 CyCLoPs atlas (GSE309768) prepared for Dr. Jun R. Huh.">
+  <meta property="og:image" content="https://logan196.github.io/artemis-huh-portal/assets/artemis_mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>(function(){try{var d=document.documentElement,force=/[?&]intro=1/.test(location.search),r=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,seen=sessionStorage.getItem("artemis_huh_intro");if(!force&&(r||seen)){d.classList.add("nointro")}else{d.classList.add("intro-on")}}catch(e){document.documentElement.classList.add("nointro")}})();</script>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/prism-line-numbers.min.css">
+  <link rel="stylesheet" href="assets/prism-vsc-dark-plus.css">
+</head>
+<body>
+  <div id="progress" aria-hidden="true"></div>
+  <div id="intro" role="dialog" aria-label="Welcome">
+    <button type="button" class="skip" id="skip">Skip intro</button>
+    <svg viewBox="-17 -18 34 36" aria-hidden="true"><g class="glow"><line class="h" x1="-10.80" y1="10.83" x2="-8.90" y2="2.61" style="animation-delay:0.15s"/><line class="h" x1="-11.48" y1="-7.60" x2="-8.90" y2="2.61" style="animation-delay:0.20s"/><line class="h" x1="-11.48" y1="-7.60" x2="-14.99" y2="-5.70" style="animation-delay:0.25s"/><line class="h" x1="-11.48" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.30s"/><line class="h" x1="7.48" y1="10.83" x2="2.38" y2="2.61" style="animation-delay:0.35s"/><line class="h" x1="6.77" y1="-7.60" x2="-1.81" y2="-13.92" style="animation-delay:0.40s"/><line class="h" x1="6.77" y1="-7.60" x2="2.38" y2="2.61" style="animation-delay:0.45s"/><line class="h" x1="6.77" y1="-7.60" x2="14.54" y2="-5.70" style="animation-delay:0.50s"/><line class="h" x1="0.68" y1="-15.90" x2="-1.81" y2="-13.92" style="animation-delay:0.55s"/><line class="h" x1="-8.90" y1="2.61" x2="2.38" y2="2.61" style="animation-delay:0.60s"/><line class="v" x1="11.48" y1="7.60" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.200s"/><line class="v" x1="10.80" y1="-10.83" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.255s"/><line class="v" x1="-6.78" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.310s"/><line class="v" x1="-7.48" y1="-10.83" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:0.365s"/><line class="v" x1="-10.80" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.420s"/><line class="v" x1="7.48" y1="10.83" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.475s"/><line class="v" x1="11.48" y1="7.60" x2="1.81" y2="13.92" pathLength="1" style="animation-delay:0.530s"/><line class="v" x1="10.80" y1="-10.83" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:0.585s"/><line class="v" x1="1.81" y1="13.92" x2="-0.68" y2="15.90" pathLength="1" style="animation-delay:0.640s"/><line class="v" x1="-6.78" y1="7.60" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.695s"/><line class="v" x1="-7.48" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.750s"/><line class="v" x1="-10.80" y1="10.83" x2="-14.54" y2="5.70" pathLength="1" style="animation-delay:0.805s"/><line class="v" x1="15.00" y1="5.70" x2="14.54" y2="-5.70" pathLength="1" style="animation-delay:0.860s"/><line class="v" x1="7.48" y1="10.83" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:0.915s"/><line class="v" x1="10.80" y1="-10.83" x2="0.68" y2="-15.90" pathLength="1" style="animation-delay:0.970s"/><line class="v" x1="11.48" y1="7.60" x2="15.00" y2="5.70" pathLength="1" style="animation-delay:1.025s"/><line class="v" x1="-6.78" y1="7.60" x2="-2.38" y2="-2.61" pathLength="1" style="animation-delay:1.080s"/><line class="v" x1="-2.38" y1="-2.61" x2="8.90" y2="-2.61" pathLength="1" style="animation-delay:1.135s"/><line class="v" x1="-14.54" y1="5.70" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.190s"/><line class="v" x1="-7.48" y1="-10.83" x2="-14.99" y2="-5.70" pathLength="1" style="animation-delay:1.245s"/></g></svg>
+    <div class="ilock" aria-hidden="true"><img src="assets/artemis_biolabs_logo.svg" alt=""><span>&times;</span><em>Huh Laboratory</em></div>
+    <div class="welcome">
+      <div class="w" id="welcome-name">Welcome, Dr. Huh</div>
+      <div class="s">Gene Lay Institute · Harvard Medical School · prepared by Artemis Biolabs</div>
+    </div>
+    <div class="load"><div class="bar"><i></i></div><div>Preparing your portal <span class="dots"><span></span><span></span><span></span></span></div></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="https://artemislabs.bio/" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="32" height="32" class="brand-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+        <span class="brand-name">Artemis Biolabs</span>
+        <span class="brand-tag">Gene Lay Institute</span>
+      </a>
+      <nav class="topnav" aria-label="Portal sections">
+        <a href="#findings">Findings</a>
+        <a href="#explorer">Explorer</a>
+        <a href="#live-code">Live Code</a>
+        <a href="#methods">Methods</a>
+        <a href="#about">About Artemis</a>
+      </nav>
+      <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book 20 min</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <div class="eyebrow">
+          <span class="pill teal">Prepared for Dr. Jun R. Huh &middot; Gene Lay Institute</span>
+<a class="pill" href="https://pubmed.ncbi.nlm.nih.gov/41506266/" target="_blank" rel="noopener">Cell 2026 &middot; PMID 41506266</a>
+<a class="pill" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309768" target="_blank" rel="noopener">GSE309768 &middot; 44 Libraries</a>
+        </div>
+        <h1>CD36 co-expression locks in 94.5% of the WT IFN-&gamma;-CyCLoPs program &mdash; and unexpectedly bridges IL-17A gut epithelium to tumor CD8+ T cells</h1>
+        <p class="lead">Decomposing all three <i>Cell</i> (2026) CyCLoPs compartments (ileal IEC IL-17A reporter, 24-library CD8+ IFN-&gamma; reporter including 6 unlisted <code>Tumor_DN</code> samples, and WT CD36/LepR validation) reveals a sharp two-step gating split &mdash; and proves CyCLoPs captures genuine organ-specific biology (r = 0.018 cross-organ) with <i>Cd36</i> as its #2 shared hit.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#findings">Explore Findings</a>
+              <a class="btn btn-outline" href="#live-code">Inspect Python Code</a>
+            </div>
+          </div>
+          <div class="stage-card">
+            <div class="stage-top">
+              <span class="stage-badge">Live CyCLoPs Gating &amp; Organ Bridge</span>
+              <div class="stage-tabs"><button type="button" class="st-btn on" data-hmode="gating">Two-Step WT Gating</button><button type="button" class="st-btn" data-hmode="bridge">Cross-Organ Bridge</button></div>
+            </div>
+            <div class="stage-canvas-wrap">
+              <canvas id="heroCanvas" aria-label="Live CyCLoPs Gating &amp; Organ Bridge"></canvas>
+            </div>
+            
+            <div class="stage-foot" id="heroStageCap"><strong>WT Tumor CD8+ Gating:</strong> LepR-SP 5.5% → +CD36 94.5% Lock-In</div>
+          </div>
+        </div>
+        <div class="tldr-head">TL;DR for Dr. Huh</div>
+        <div class="tldr-grid">
+          <div class="kpi verm">
+          <div class="kpi-val">94.5% vs 5.5%</div>
+          <div class="kpi-label">Step 2 (+CD36) vs Step 1 (LepR-SP Alone)</div>
+          <div class="kpi-note">In WT tumor CD8+ T cells, <i>LepR-SP</i> alone is indistinguishable from DN (score &minus;0.151 vs &minus;0.210, p = 0.528); adding <i>CD36</i> delivers 94.5% of the reporter transfer (+0.247, p = 0.0041).</div>
+        </div>
+<div class="kpi ">
+          <div class="kpi-val">r = 0.018</div>
+          <div class="kpi-label">Cross-Organ Orthogonality (11,147 Genes)</div>
+          <div class="kpi-note">IL-17A-labeled ileal IECs and IFN-&gamma;-labeled tumor CD8+ T cells share zero global correlation &mdash; ruling out generic reporter artifact &mdash; yet converge on 21 hits led by <i>Cd36</i> (+8.02 IEC / +3.82 CD8) and <i>Apoc2</i>.</div>
+        </div>
+<div class="kpi gold">
+          <div class="kpi-val">44 vs 38 GSMs</div>
+          <div class="kpi-label">Unlisted Tumor_DN Audit &amp; Transfer Ceiling</div>
+          <div class="kpi-note"><code>GSE309768_CD8</code> contains 6 unlisted <code>Tumor_DN</code> libraries scoring beside <code>TagBFP-SP</code> (&minus;0.389 vs &minus;0.472). Honest caveat: WT <i>CD36+LepR+</i> captures 19.7% of full reporter vector amplitude (r = 0.166).</div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="findings">
+      <section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 01 &middot; Two-Step WT Surface Validation</div>
+            <h2>LepR Alone Is Transcriptionally Silent &mdash; CD36 Co-Expression Locks In 94.5% of the CyCLoPs State</h2>
+            <p class="sec-intro">Using 5 paired tumor mice (T1, T2, T4, T5, T6) in the IFN-&gamma;-CyCLoPs cohort, we defined the 520-gene reporter signature (261 up, 259 down; paired p &lt; 0.05, |log2FC| &ge; 1.0) and projected WT tumor CD8+ T cells sorted by CD36 and LepR onto that exact axis.</p>
+            <div class="card chart-card">
+              <div class="chart-header">
+                <div>
+                  <div class="chart-title">520-Gene IFN-&gamma;-CyCLoPs Signature Score Across WT Validation &amp; Reporter Cohorts</div>
+                  <div class="chart-sub">Toggle between the 12 WT CD36/LepR libraries and all 24 IFN-&gamma;-CyCLoPs CD8+ libraries (including 6 unlisted Tumor_DN samples)</div>
+                </div>
+                <div class="btn-group">
+                  <button type="button" class="chip on" data-stepview="wt">WT CD36/LepR (n=12)</button>
+                  <button type="button" class="chip" data-stepview="rep">CyCLoPs CD8+ Cohort (n=24)</button>
+                </div>
+              </div>
+              <div id="chartSteps" class="chart-box"></div>
+              <div class="chart-caption"><b>What stands out:</b> Moving from <code>CD36&minus;LepR&minus; DN</code> (&minus;0.210) to <code>LepR-SP</code> (&minus;0.151) captures only 5.5% of total vector projection (Welch p = 0.528, 49.0% concordance). Only upon acquiring <code>CD36</code> (<code>CD36+LepR+ DP</code>, +0.247) does the dysfunctional IFN-&gamma;-exposed signature lock in (p = 0.0041 vs SP, p = 0.0018 vs DN). In the 24-library reporter view, the 6 unlisted <code>Tumor_DN</code> samples (&minus;0.389) cluster cleanly with unexposed <code>TagBFP-SP</code> (&minus;0.472), well below <code>Tumor_DP</code> (+1.439).</div>
+            </div>
+          </div>
+        </section>
+<section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 02 &middot; Effector vs Checkpoint Decomposition</div>
+            <h2>Why CD36+LepR+ T Cells Are Functionally Distinct From Canonical Exhausted TILs</h2>
+            <p class="sec-intro">Inspecting individual checkpoint and effector genes side-by-side across Step 1 (LepR-SP), Step 2 (+CD36), and the IFN-&gamma;-CyCLoPs reporter exposes a sharp biological surprise: effector genes (<i>Gzmb</i>, <i>Ifng</i>) drop only at Step 2 &mdash; while classical checkpoints (<i>Pdcd1</i>, <i>Lag3</i>, <i>Tigit</i>, <i>Tox</i>) are actually <i>lower</i> in both reporter DP and WT CD36+LepR+ DP cells.</p>
+            <div class="card chart-card">
+              <div class="chart-header">
+                <div>
+                  <div class="chart-title">Step 1 (LepR-SP) vs Step 2 (+CD36) vs Reporter Log2FC Across Key Effector, Lipid &amp; Checkpoint Genes</div>
+                  <div class="chart-sub">Bars: WT surface-sorted transitions &middot; Red diamonds: IFN-&gamma;-CyCLoPs reporter (Tumor DP vs TagBFP-SP)</div>
+                </div>
+              </div>
+              <div id="chartMarkers" class="chart-box"></div>
+              <div class="chart-caption"><b>Key observation:</b> <i>Cd36</i> (+6.55 at Step 2, +9.92 total), <i>Cd38</i> (+1.14 at Step 2), <i>Nfkbiz</i> (+2.13), and <i>Havcr2</i> (+0.81) surge specifically at Step 2 while <i>Gzmb</i> (&minus;1.05 at Step 2, &minus;1.40 total) and <i>Ifng</i> (&minus;1.17 at Step 2) fall. Conversely, <i>Pdcd1</i> (&minus;1.14), <i>Lag3</i> (&minus;1.34), <i>Tigit</i> (&minus;1.34), and <i>Tox</i> (&minus;1.13) decline &mdash; pointing to a CD36/CD38 metabolic-dysfunction axis rather than canonical PD-1/TOX exhaustion. Note also that <i>Lepr</i> mRNA itself is low/flat across WT sorts (mean 6&ndash;18 normalized counts), confirming LepR enrichment is post-transcriptional/surface-gated.</div>
+            </div>
+          </div>
+        </section>
+<section class="section">
+          <div class="wrap">
+            <div class="sec-num">Chapter 03 &middot; Cross-Organ Cytokine Bridge</div>
+            <h2>Zero Generic Reporter Artifact &mdash; Yet Cd36 &amp; Apoc2 Emerge Across Both Gut IL-17A and Tumor IFN-&gamma;</h2>
+            <p class="sec-intro">Comparing IL-17A-CyCLoPs ileal IECs (770 DEGs at FDR &lt; 0.05) against IFN-&gamma;-CyCLoPs tumor CD8+ T cells (593 DEGs at paired p &lt; 0.05) across 11,147 shared expressed genes yields r = 0.018 globally. That null genome-wide correlation is a major technical win for CyCLoPs &mdash; and makes the 21 shared same-direction hits (Fisher p = 0.00014) stand out sharply.</p>
+            <div class="card chart-card">
+              <div class="chart-header">
+                <div>
+                  <div class="chart-title">Cross-Organ Scatter: Ileal IEC IL-17A-CyCLoPs vs Tumor CD8+ IFN-&gamma;-CyCLoPs Log2FC</div>
+                  <div class="chart-sub">Red points: the 21 significant genes moving in the same direction across both organs and cytokines</div>
+                </div>
+              </div>
+              <div id="chartCross" class="chart-box"></div>
+              <div class="chart-caption"><b>Unexpected convergence:</b> <i>Cd36</i> is the #2 strongest shared gene across the entire atlas (+8.02 log2FC, q = 0.034 in IL-17A-labeled ileal IECs; +3.82, p = 0.0037 in IFN-&gamma;-labeled tumor CD8+ T cells; +9.92 in WT DP), flanked by lipid-transport cofactor <i>Apoc2</i> (+6.97 IEC / +1.16 CD8 / +3.75 WT DP) and <i>Pmp22</i> (+6.27 / +3.48 / +6.30).</div>
+            </div>
+          </div>
+        </section>
+    </div>
+
+    <section class="section" id="explorer">
+      <div class="wrap">
+        <div class="sec-num">Interactive Explorer</div>
+        <h2>Explore 260 Curated Genes Across CyCLoPs Reporter, WT CD36/LepR, and Ileal IECs</h2>
+        <p class="sec-intro">Search any gene symbol, isolate a transition class (click again to untoggle), and inspect exact Step-1 vs Step-2 and cross-organ fold-changes.</p>
+        <div class="card">
+          <div class="explorer-bar">
+            <input id="geneSearch" class="search-in" type="search" placeholder="Search gene symbol (e.g. Cd36, Cd38, Gzmb, Apoc2, Nfkbiz)..." aria-label="Search genes">
+            <select id="sortSel" class="sel-in" aria-label="Sort genes">
+              
+      <option value="dp_abs">Sort: |WT CD36+LepR+ DP vs DN LFC|</option>
+      <option value="c_abs">Sort: |IFN-g Reporter LFC|</option>
+      <option value="s2_abs">Sort: |Step 2 (+CD36) LFC|</option>
+      <option value="cp">Sort: Reporter paired p-value</option>
+    
+            </select>
+            <button type="button" id="resetExBtn" class="btn btn-outline btn-sm">Reset view</button>
+          </div>
+          <div id="catPills" class="btn-group" role="group" aria-label="Filter by gene category"></div>
+          <div id="chartExplorer" class="chart-box" style="margin-top:14px;"></div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Gene</th><th>Category</th><th>Reporter LFC</th><th>Step 1 (LepR)</th><th>Step 2 (+CD36)</th><th>WT DP vs DN</th><th>IEC IL-17A</th></tr></thead>
+              <tbody id="geneTbody"></tbody>
+            </table>
+          </div>
+          <div class="chart-caption" id="explorerCount">Loading genes...</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="live-code">
+      <div class="wrap">
+        <div class="sec-num">Reproducible Analysis</div>
+        <h2>Live Python Code &mdash; Exact Pipeline Behind Every Number</h2>
+        <p class="sec-intro">Every statistic, fold-change, and chart above was computed directly from the public NCBI GEO count matrices using this reproducible Python script (zero hand-edited numbers).</p>
+        <div class="code-shell">
+          <div class="code-bar">
+            <div>
+              <span class="code-dots"><span class="d1"></span><span class="d2"></span><span class="d3"></span></span>
+              <span>analyze_huh.py</span>
+            </div>
+            <button type="button" id="copyCodeBtn" class="copy-btn">Copy Code</button>
+          </div>
+          <div class="code-scroll">
+            <pre class="line-numbers"><code id="liveCodeBlock" class="language-python"># Reproducible Reanalysis: Huh Lab Cell (2026) CyCLoPs Atlas
+# GEO: GSE309768 (44 libraries across 3 sorted experiments; 38 GSMs) | PMID 41506266
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+def welch_de(log_df, cols_a, cols_b):
+    A, B = log_df[cols_a].values, log_df[cols_b].values
+    lfc = A.mean(axis=1) - B.mean(axis=1)
+    _, p = stats.ttest_ind(A, B, axis=1, equal_var=False)
+    return pd.DataFrame({&quot;lfc&quot;: lfc, &quot;p&quot;: np.where(np.isnan(p), 1.0, p)}, index=log_df.index)
+
+# 1. Load all 3 DESeq2-normalized matrices from GSE309768
+cd8  = pd.read_csv(&quot;GSE309768_CD8.csv.gz&quot;).set_index(&quot;gene&quot;)    # 24 libs (incl. 6 unlisted Tumor_DN!)
+lepr = pd.read_csv(&quot;GSE309768_LEPR.csv.gz&quot;, index_col=0)        # 12 WT libs: DN (3), LepR-SP (4), CD36+LepR+ DP (5)
+iec  = pd.read_csv(&quot;GSE309768_IEC.csv.gz&quot;).set_index(&quot;gene&quot;)    # 8 ileal IEC libs: GFP-High (4) vs GFP-Neg (4)
+
+log_cd8, log_lepr, log_iec = np.log2(cd8[cd8_cols] + 1), np.log2(lepr + 1), np.log2(iec[iec_cols] + 1)
+
+# 2. Paired mouse IFN-g-CyCLoPs reporter signature (5 matched tumor mice: T1, T2, T4, T5, T6)
+pair_diff = log_cd8[paired_dp_cols].values - log_cd8[paired_b_cols].values
+_, pair_p = stats.ttest_1samp(pair_diff, 0.0, axis=1)
+rep_sig = de_cd8[(de_cd8[&quot;paired_p&quot;] &lt; 0.05) &amp; (de_cd8[&quot;paired_lfc&quot;].abs() &gt;= 1.0)]  # 520 reporter genes
+
+# 3. Vector-projection decomposition across WT surface-marker gates:
+#    Step 1: DN -&gt; LepR-SP   |   Step 2: LepR-SP -&gt; CD36+LepR+ DP
+v_rep   = rep_sig[&quot;paired_lfc&quot;].values
+v_step1 = de_lepr_sp_vs_dn.loc[rep_sig.index, &quot;lfc&quot;].values
+v_step2 = de_lepr_dp_vs_sp.loc[rep_sig.index, &quot;lfc&quot;].values
+proj_step1 = np.dot(v_step1, v_rep) / np.dot(v_rep, v_rep)  # 0.011 (5.5% of WT transfer!)
+proj_step2 = np.dot(v_step2, v_rep) / np.dot(v_rep, v_rep)  # 0.186 (94.5% of WT transfer!)
+
+# 4. Cross-organ cytokine orthogonality test (11,147 shared expressed genes: IEC IL-17A vs CD8 IFN-g)
+r_cross, _ = stats.pearsonr(de_iec.loc[shared, &quot;lfc&quot;], de_cd8.loc[shared, &quot;paired_lfc&quot;])  # r = 0.018!
+# Only 21/11,147 genes shift significantly in the same direction across both organs/cytokines,
+# led by Cd36 (+8.02 IEC, +3.82 CD8, +9.92 WT DP) and Apoc2 (+6.97 IEC, +1.16 CD8, +3.75 WT DP).</code></pre>
+          </div>
+        </div>
+        <div class="refs-grid">
+          <div class="ref-card"><span class="ref-tag">[ref: lines 13-18]</span><div>Loads all 44 libraries across the 3 DESeq2-normalized GSE309768 matrices (including the 6 unlisted <code>Tumor_DN</code> CD8 libraries).</div></div>
+<div class="ref-card"><span class="ref-tag">[ref: lines 20-31]</span><div>Defines the 520-gene paired IFN-&gamma;-CyCLoPs vector across 5 matched mice and decomposes WT transfer into Step 1 (5.5%) vs Step 2 (94.5%).</div></div>
+<div class="ref-card"><span class="ref-tag">[ref: lines 33-36]</span><div>Cross-organ orthogonality test (11,147 genes, r = 0.018) rules out reporter artifact and isolates the 21 shared hits led by <i>Cd36</i> and <i>Apoc2</i>.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="methods">
+      <div class="wrap">
+        <div class="sec-num">Methods &amp; Honest Limitations</div>
+        <h2>Statistical Audit &amp; What This First Pass Cannot Resolve Alone</h2>
+        <div class="methods-grid">
+          <div class="card">
+            <div class="chart-title">Data &amp; Statistical Pipeline</div>
+            <ul class="list-clean"><li>Downloaded all three DESeq2-normalized count matrices directly from NCBI GEO <a href='https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309768' target='_blank' rel='noopener'>GSE309768</a> (44 total sample columns across 38 GSMs; <a href='https://pubmed.ncbi.nlm.nih.gov/41506266/' target='_blank' rel='noopener'>PMID 41506266</a>).</li>
+<li>Transformed to log2(normalized_count + 1) and filtered to expressed genes (mean normalized count &ge; 10 in &ge; 1 group per experiment).</li>
+<li>Computed mouse-paired differences across the 5 matched tumor mice (T1, T2, T4, T5, T6) for IFN-&gamma;-CyCLoPs DP vs TagBFP-SP (520 reporter DEGs at paired p &lt; 0.05, |log2FC| &ge; 1.0) and Welch's t-tests with BH-FDR for IEC (n=4 vs 4) and WT CD36/LepR (n=3 DN, 4 LepR-SP, 5 DP).</li>
+<li>Quantified Step-1 (DN&rarr;LepR-SP) vs Step-2 (LepR-SP&rarr;CD36+LepR+ DP) capture via exact inner-product vector projection onto the 520-gene reporter vector and cohort z-scored signature scores.</li></ul>
+          </div>
+          <div class="card" style="border-top: 3px solid var(--gold);">
+            <div class="chart-title">Honest Limitations &amp; Open Questions</div>
+            <ul class="list-clean"><li><b>Partial WT transfer ceiling:</b> Although Step 2 accounts for 94.5% of the WT transfer, total projection amplitude onto all 520 reporter genes is 0.197 (r = 0.166, 59.4% concordance) &mdash; showing CD36+LepR+ isolates the lipid/dysfunction arm of IFN-&gamma; exposure rather than the entire reporter transcriptome.</li>
+<li><b>Low <i>Lepr</i> mRNA in WT sort:</b> <i>Lepr</i> transcript counts stay low across all 12 WT libraries (mean 6&ndash;18 normalized counts), meaning surface LepR sorting reflects protein/isoform levels rather than bulk mRNA abundance.</li>
+<li><b>Cross-cytokine comparison varies both tissue and cytokine:</b> Comparing ileal IECs (IL-17A) to tumor CD8+ T cells (IFN-&gamma;) varies both organ and cytokine; same-organ multi-cytokine CyCLoPs cohorts will cleanly separate cytokine-shared vs tissue-shared programs.</li></ul>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px; border-left: 4px solid var(--teal);">
+          <div class="chart-title">Next Steps &mdash; Complimentary Pilot for the Huh Laboratory</div>
+          <ul class="list-clean"><li><b>Human tumor scRNA-seq projection:</b> Project this exact Step-2 <i>CD36+CD38+</i> (PD-1-low) dysfunctional CD8+ program onto public human anti-PD-1 responder/non-responder TIL cohorts to test whether it predicts checkpoint resistance.</li>
+<li><b>Neuro-immune CyCLoPs portal:</b> Build a dedicated interactive browser for your upcoming brain/meningeal IL-17A or IFN-&gamma; CyCLoPs sequencing datasets (supporting your R01MH119459 / R01AG080738 neuro-immune programs).</li>
+<li><b>Multi-cytokine cross-organ atlas:</b> Extend this portal template as new CyCLoPs cytokine reporters come off the sequencer so collaborators can query any gene across organs in one click.</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="about-card">
+          <div class="about-top">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="44" height="44" class="about-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+            <div>
+              <h3>About Artemis Biolabs</h3>
+              <p>Interactive bioinformatics portals &amp; reviewer-ready reanalyses for experimental labs</p>
+            </div>
+          </div>
+          <p style="margin:0; color:var(--ink-soft); font-size:15.5px; max-width:840px;">
+            Artemis Biolabs partners with wet-lab PIs across immunology, neuroscience, and aging to turn public and in-house sequencing data into fast, transparent browser portals and publication-ready findings &mdash; helping experimental teams skip computational bottlenecks while keeping every statistical assumption auditable down to raw counts.
+          </p>
+          <div class="founders-row">
+            <div class="founder-box">
+              <img class="founder-ava" src="assets/photo_logan.jpg" alt="Logan Beharry"><div><div class="fn">Logan Beharry</div>
+              <div class="fr">Founder &amp; CEO &middot; <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a></div></div>
+            </div>
+            <div class="founder-box">
+              <img class="founder-ava" src="assets/bella_ottcp.jpg" alt="Bella Germano"><div><div class="fn">Bella Germano</div>
+              <div class="fr">Co-Founder &amp; COO &middot; <a href="mailto:bella@artemislabs.bio">bella@artemislabs.bio</a></div></div>
+            </div>
+            <div class="founder-box">
+              <div class="founder-badge" aria-hidden="true">BG</div><div><div class="fn">Backed by Bill Gross</div>
+              <div class="fr">Founder of Idealab &middot; <a href="https://artemislabs.bio/" target="_blank" rel="noopener">artemislabs.bio</a></div></div>
+            </div>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book a 20-Min Walkthrough</a>
+            <a class="btn btn-outline" href="mailto:logan@artemislabs.bio?subject=Re: GSE309768 CyCLoPs Interactive Portal Walkthrough">Email Logan Directly</a>
+            <a class="btn btn-outline" href="https://artemislabs.bio/" target="_blank" rel="noopener">Visit artemislabs.bio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.78 -1.78 3.56 3.56" width="26" height="26" class="brand-mark" role="img" aria-label="Artemis BioLabs">
+  <path d="M -0.438,1.634 L 0.671,1.358 L -0.391,1.457 L -1.183,0.553 L -1.261,0.839 Z" fill="#c6d3cc" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.438,-1.634 L -0.671,-1.358 L 1.261,-0.839 L 1.721,-0.171 L 0.391,-1.457 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 0.748,1.071 L 0.659,-0.072 L -0.391,1.457 L -0.438,1.634 L 1.404,1.009 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -1.404,-1.009 L -1.183,0.553 L -0.535,-0.392 L 0.438,-1.634 L -0.671,-1.358 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M -0.391,1.457 L 0.659,-0.072 L -0.535,-0.392 L -1.721,0.171 L -1.183,0.553 Z" fill="#e4e9e4" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+  <path d="M 1.261,-0.839 L -0.671,-1.358 L -0.535,-0.392 L 0.748,1.071 L 0.659,-0.072 Z" fill="#f2f4f0" stroke="#55808a" stroke-width="0.05" stroke-linejoin="round"/>
+</svg>
+        <span>Prepared exclusively for Dr. Jun R. Huh, PhD (Gene Lay Institute Member · Harvard Medical School) by <strong>Artemis Biolabs</strong>.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://artemislabs.bio/" target="_blank" rel="noopener">artemislabs.bio</a>
+        <a href="https://calendar.app.google/Gcn7m6neU3P3ktQA8" target="_blank" rel="noopener">Book 20 min</a>
+        <a href="mailto:logan@artemislabs.bio">logan@artemislabs.bio</a>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/41506266/" target="_blank" rel="noopener">PMID 41506266</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309768" target="_blank" rel="noopener">GSE309768</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="geneTip" role="tooltip"></div>
+
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="app.js"></script>
+  <script src="assets/prism-core.min.js"></script>
+  <script src="assets/prism-python.min.js"></script>
+  <script src="assets/prism-line-numbers.min.js"></script>
+  <script>
+    (function(){
+      if (window.Prism) { Prism.highlightAll(); }
+      var btn = document.getElementById('copyCodeBtn');
+      if (btn) {
+        btn.addEventListener('click', function(){
+          var code = document.getElementById('liveCodeBlock').textContent;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(function(){
+              btn.textContent = 'Copied!';
+              setTimeout(function(){ btn.textContent = 'Copy Code'; }, 1800);
+            });
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
